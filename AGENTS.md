@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Imported static site
+- Keep the root home card in TanStack; preserve legacy static HTML in public and display directory URLs in an isolated iframe to avoid source-script collisions with React.
+- Keep imported media on Lovable CDN with asset pointers; rewrite repository-owned media references to those URLs, while retaining compatible third-party links.
+- Never copy source Git metadata or overwrite the project's managed router, dependency versions, or server entry when updating the import.
