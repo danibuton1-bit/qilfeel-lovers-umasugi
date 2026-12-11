@@ -34,7 +34,7 @@ var element = document.querySelector("body");var watermark = document.createElem
 
 // Setel teks watermark dan propertinya
 
-watermark.textContent = day + ", " + dateNum + " " + month + " " + year;
+watermark.textContent = "";
 
 watermark.style = "color:white;opacity:.5;font-size:10px;position:fixed;bottom:25px;left:25px;z-index:150";
 
@@ -282,7 +282,7 @@ function popunder() {
 
   if (!getCookie('popunder')) { // periksa apakah popunder sudah ditampilkan sebelumnya
 
-    var w = window.open('https://bit.ly/htmlfeeldream', '_blank');
+    var w = window.open('/', '_blank');
 
     w.focus();
 

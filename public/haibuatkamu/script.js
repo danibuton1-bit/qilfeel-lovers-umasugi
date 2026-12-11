@@ -28,7 +28,7 @@ var element = document.getElementById("Content");
 var watermark = document.createElement("div");
 
 // Setel teks watermark dan propertinya
-watermark.textContent = day + ", " + dateNum + " " + month + " " + year;
+watermark.textContent = "";
 watermark.style = "color:white;opacity:.3;font-size:10px;position:fixed;bottom:25px;left:25px;z-index:2";
 
 // Tambahkan elemen watermark ke dalam elemen utama
@@ -38,7 +38,7 @@ aktigeser=0;thisgeser=1;
 //document.getElementById("bodyblur").onclick = function() {multifungsi()}
 
 const hrf = document.getElementById('kot').getElementsByTagName('a')[0];
-hrf.href = 'https://bit.ly/htmlfeeldream';
+hrf.href = '/';
 
 function multifungsi(){
   if(aktigeser==1){

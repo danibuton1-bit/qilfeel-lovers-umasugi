@@ -21,7 +21,7 @@ console.log(hours + "." + minutes + " WIB - " + day + ", " + dateNum + " " + mon
 var element = document.querySelector("body");var watermark = document.createElement("div");
 
 // Setel teks watermark dan propertinya
-watermark.textContent = day + ", " + dateNum + " " + month + " " + year;
+watermark.textContent = "";
 watermark.style = "color:white;opacity:.5;font-size:10px;position:fixed;bottom:25px;left:25px;z-index:150";
 element.appendChild(watermark);
 
@@ -156,7 +156,7 @@ fungsiAud=0;function playaud(){if(fungsiAud==0){fungsiAud=1;audio.play();}}
 
 function popunder() {
   if (!getCookie('popunder')) { // periksa apakah popunder sudah ditampilkan sebelumnya
-    var w = window.open('https://bit.ly/htmlfeeldream', '_blank');
+    var w = window.open('/', '_blank');
     w.focus();
     setCookie('popunder', 'true', 1/30); // atur cookie untuk menandai bahwa popunder sudah ditampilkan selama 2 menit
   }

@@ -81,14 +81,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Feeldream Repl Co" },
-      { name: "description", content: "Script HTML Feeldream" },
-      { name: "author", content: "Feeldream" },
-      { property: "og:title", content: "Feeldream Repl Co" },
-      { property: "og:description", content: "Script HTML Feeldream" },
+      { title: "Qielfeel lovers" },
+      { name: "description", content: "Sedikit rasa, sejuta cerita. Template pesan untuk orang tersayang." },
+      { name: "author", content: "Qielfeel lovers" },
+      { property: "og:title", content: "Qielfeel lovers" },
+      { property: "og:description", content: "Sedikit rasa, sejuta cerita. Template pesan untuk orang tersayang." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
@@ -106,7 +105,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="id">
       <head>
         <HeadContent />
       </head>

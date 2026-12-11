@@ -1,4 +1,4 @@
-window.location.replace("https://www.feeldream.my.id/2023/01/script-html-bucin.html");
+void 0;
 
 document.getElementById("loveIn").onclick = function() {
     if(fungsiAwal==0){

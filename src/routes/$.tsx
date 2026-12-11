@@ -1,4 +1,4 @@
-import { createFileRoute, notFound, redirect } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { resolveImportedPath } from "../lib/imported-site";
 
 export const Route = createFileRoute("/$")({
@@ -8,12 +8,12 @@ export const Route = createFileRoute("/$")({
     if (!target.page) throw notFound();
   },
   head: ({ params }) => {
-    const title = resolveImportedPath(params._splat ?? "").page?.title ?? "Feeldream";
+    const title = "Qielfeel lovers · Demo template";
     return { meta: [
       { title },
-      { name: "description", content: "Script HTML Feeldream" },
+      { name: "description", content: "Buka pesan untuk orang tersayang bersama Qielfeel lovers." },
       { property: "og:title", content: title },
-      { property: "og:description", content: "Script HTML Feeldream" },
+      { property: "og:description", content: "Buka pesan untuk orang tersayang bersama Qielfeel lovers." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ] };
@@ -25,5 +25,5 @@ function ImportedPage() {
   const { _splat } = Route.useParams();
   const page = resolveImportedPath(_splat ?? "").page;
   if (!page) return null;
-  return <iframe className="imported-page" src={page.src} title={page.title} allow="autoplay; fullscreen" />;
+  return <div className="q-demo-page"><div className="q-demo-bar"><Link to="/">← Kembali ke katalog</Link><span>Qielfeel lovers · Demo</span></div><iframe className="imported-page" src={page.src} title="Demo template Qielfeel lovers" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" allow="autoplay; fullscreen" /></div>;
 }
